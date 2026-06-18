@@ -3,9 +3,9 @@ from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from google import genai
-from dotenv import load_load
+from dotenv import load_dotenv
 
-# Load local environment variables (for local testing, ignored on Render)
+# Load local environment variables (for local testing, safely ignored on Render)
 load_dotenv()
 
 # 1. Initialize FastAPI Server
